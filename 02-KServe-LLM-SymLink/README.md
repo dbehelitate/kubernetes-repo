@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img width="280" height="140" alt="brain_logo-B6LLJ4-J" src="https://github.com/user-attachments/assets/e692f026-dfb0-40d0-9462-ef4cfc8c5c4f" />  
+  <img width="280" height="140" alt="brain_logo-B6LLJ4-J" src="https://github.com/user-attachments/assets/69f56d38-a864-4311-9d69-0419dfbe840d" />  
 </p>  
 
 ### <p align="center">https://killercoda.com/dbehelitate/scenario/kserve</p>    
