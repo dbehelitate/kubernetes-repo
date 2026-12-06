@@ -5,22 +5,28 @@
 
 ### <p align="center">https://killercoda.com/dbehelitate/scenario/kserve</p>    
 ### <p align="center">Available as a Killercoda scenario: click the link </p>
-  
+
+
 #### <p align="center">Most of the files here are just Proof of concept</p>    
 
----
+---  
 
 
 
       
 ## Four approaches to Serve Ai on Kubernetes 
-<img width="742" height="571" alt="Screenshot_2026-10-03_16-02-58" src="https://github.com/user-attachments/assets/444db7c2-a067-48cb-8970-3ee2d5812c80" />
   
-We will use vLLM and KServe to learn about some importants Kubernetes overlooked concepts.  
 Thanks to RED HAT for teaching me about these tips and tricks.
+  
+<p align="center">
+<img width="742" height="571" alt="Screenshot_2026-10-03_16-02-58" src="https://github.com/user-attachments/assets/68473aa4-362f-4553-8704-fa8479022f0b" />
+</p>
+  
 
-<img width="742" height="328" alt="Screenshot_2026-10-03_15-47-19" src="https://github.com/user-attachments/assets/315af07c-0398-468d-86b9-aaa8111aa21e" />
-
+<p align="center">
+<img width="742" height="328" alt="Screenshot_2026-10-03_15-47-19" src="https://github.com/user-attachments/assets/9b6d7e43-6146-4d73-8ab7-ee547cae159e" />
+</p>
+  
 ### -ModelCars with OCI container:   
 make a KServe container with vLLM runtime read a Model Container with no copy in between adding a SymLink to emptyDir rather than copy paste inside it. 
   
