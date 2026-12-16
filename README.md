@@ -1,3 +1,8 @@
+## Embeddings Containers Patterns  
+<p align="center">
+<img width="666" height="300" alt="EMBEDDINGS CAR PATTERNS" src="https://github.com/user-attachments/assets/4f83e0d7-3ecd-4e0f-ac48-6de7abd8bf4e" />
+</p>
+  
 ## RAG on Kubernetes Objects  
 <p align="center">
 <img width="666" height="444" alt="RAG" src="https://github.com/user-attachments/assets/452cf171-e057-459c-9bf2-8ac53cce889a" />
@@ -14,10 +19,7 @@
 
 
 
-## Embeddings Containers Patterns  
-<p align="center">
-<img width="666" height="300" alt="EMBEDDINGS CAR PATTERNS" src="https://github.com/user-attachments/assets/4f83e0d7-3ecd-4e0f-ac48-6de7abd8bf4e" />
-</p>
+
     
 ## Agent Async Deployment  
 <p align="center">
