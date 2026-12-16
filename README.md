@@ -1,8 +1,4 @@
-## Embeddings Containers Patterns  
-<p align="center">
-<img width="666" height="300" alt="EMBEDDINGS CAR PATTERNS" src="https://github.com/user-attachments/assets/4f83e0d7-3ecd-4e0f-ac48-6de7abd8bf4e" />
-</p>
-  
+
 ## RAG on Kubernetes Objects  
 <p align="center">
 <img width="666" height="444" alt="RAG" src="https://github.com/user-attachments/assets/452cf171-e057-459c-9bf2-8ac53cce889a" />
@@ -10,6 +6,11 @@
     
 <p align="center">
 <img width="666" height="250" alt="RAG COMPONENTS" src="https://github.com/user-attachments/assets/021dfeaa-eef8-4120-943c-2358a8a9dc87" />
+</p>
+  
+## Embeddings Containers Patterns  
+<p align="center">
+<img width="666" height="300" alt="EMBEDDINGS CAR PATTERNS" src="https://github.com/user-attachments/assets/4f83e0d7-3ecd-4e0f-ac48-6de7abd8bf4e" />
 </p>
   
 ## ETL Pipeline
