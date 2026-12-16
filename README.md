@@ -1,9 +1,3 @@
-  
-## ETL Pipeline
-<p align="center">
-<img width="666" height="411" alt="ETL" src="https://github.com/user-attachments/assets/263522e3-a57b-4b7e-96d4-c40d1312cf4d" />
-</p>
-
 ## RAG on Kubernetes Objects  
 <p align="center">
 <img width="666" height="444" alt="RAG" src="https://github.com/user-attachments/assets/452cf171-e057-459c-9bf2-8ac53cce889a" />
@@ -12,6 +6,13 @@
 <p align="center">
 <img width="666" height="250" alt="RAG COMPONENTS" src="https://github.com/user-attachments/assets/021dfeaa-eef8-4120-943c-2358a8a9dc87" />
 </p>
+  
+## ETL Pipeline
+<p align="center">
+<img width="666" height="411" alt="ETL" src="https://github.com/user-attachments/assets/263522e3-a57b-4b7e-96d4-c40d1312cf4d" />
+</p>
+
+
 
 ## Embeddings Containers Patterns  
 <p align="center">
